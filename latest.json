@@ -1,0 +1,15 @@
+{
+  "version": "1.10.1",
+  "notes": "- Lists: a space can be a list of things to do. Write a task or put any item into it with \u2318P, tick it off with \u2318D or a click; what is done moves to the end and the sidebar counts what is left. \u21e7\u2318N starts a new list.\n- Kopi keeps itself up to date: it looks for a new version a few times a day and installs it while the shelf is closed. Settings shows the version, a button to check now and a switch to turn this off.\n- Scrolling the shelf is smooth: wheel movement is applied once per frame and cards no longer react to the pointer while the strip moves.\n- New Year design: the falling snow no longer repaints the shelf. Glass design: cards rely on the window's own blur.\n- Signed with a Developer ID and notarized by Apple.",
+  "pub_date": "2026-12-02T16:36:28Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcXhWRDRBM3J6ZzFmTCtMOURPbkZ6ZFo3VXRXZkxZdVFwdTRpNWNBT2V5ZW1uN1drUnhYL2J3OEpqL0Z3SzZPSEloeGs4azM0ZDBtcmdHb1dsYWxBVVpDenhtMDlSY0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5MTMxCWZpbGU6S29waS5hcHAudGFyLmd6CXZlcnNpb246MS4xMC4xCnNQMjJKWitNK1pGRlY1YWk4QWNBRE1pclhvbkgxMC9QZ3lBc2FzaTEyL0tDUVV2dE95RmhkMnE2ZjIwbXAyVWlZM0x6a0V3NkUzcTBhRXUvRzc2REFnPT0K",
+      "url": "https://github.com/Clay-Tech/kopi/releases/download/v1.10.1/Kopi.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcXhWRDRBM3J6ZzFmTCtMOURPbkZ6ZFo3VXRXZkxZdVFwdTRpNWNBT2V5ZW1uN1drUnhYL2J3OEpqL0Z3SzZPSEloeGs4azM0ZDBtcmdHb1dsYWxBVVpDenhtMDlSY0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5MTMxCWZpbGU6S29waS5hcHAudGFyLmd6CXZlcnNpb246MS4xMC4xCnNQMjJKWitNK1pGRlY1YWk4QWNBRE1pclhvbkgxMC9QZ3lBc2FzaTEyL0tDUVV2dE95RmhkMnE2ZjIwbXAyVWlZM0x6a0V3NkUzcTBhRXUvRzc2REFnPT0K",
+      "url": "https://github.com/Clay-Tech/kopi/releases/download/v1.10.1/Kopi.app.tar.gz"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Runs in the public repository. A build arrives as a single commit on the "incoming" branch; this
+# turns it into the release that the download link and running copies of Kopi point at.
+name: Publish
+
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(cat VERSION)"
+          case "$version" in *[!0-9.]*|"") echo "::error::Unexpected version '$version'"; exit 1;; esac
+          files="Kopi.dmg Kopi.app.tar.gz Kopi.app.tar.gz.sig latest.json"
+          if gh release view "v$version" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "v$version" $files --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "v$version" $files --repo "$GITHUB_REPOSITORY" --target main --title "Kopi $version" --notes-file NOTES.md --latest
+          fi
